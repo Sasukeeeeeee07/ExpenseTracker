@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "45015428393",
+    "project_id": "culture-21722",
+    "storage_bucket": "culture-21722.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:45015428393:android:fec0ddc250158fe28e1b38",
+        "android_client_info": {
+          "package_name": "com.example.expentracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYF8TefzNHKHZUcNRcc6NqNTp6IIxQJ9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:45015428393:android:ed082f273604d7e68e1b38",
+        "android_client_info": {
+          "package_name": "com.example.firebasedcrude"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYF8TefzNHKHZUcNRcc6NqNTp6IIxQJ9M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
